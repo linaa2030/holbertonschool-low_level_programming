@@ -17,6 +17,10 @@ int main(void)
             printf("Bye!\n");
             break;
         }
+if (Choice < 0 || Choice > 4)
+{
+    printf("Invalid choice\n");
+}
     }
     return (0);
 }
